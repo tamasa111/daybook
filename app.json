@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Daybook",
+    "slug": "daybook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.daybook.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#A9522C",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.daybook.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "daybook",
+    "backgroundColor": "#FAF6F0",
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#FAF6F0",
+          "dark": {
+            "backgroundColor": "#141210"
+          }
+        }
+      ]
+    ]
+  }
+}
